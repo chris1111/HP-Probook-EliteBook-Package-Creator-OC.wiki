@@ -1,4 +1,4 @@
-Everythings work Facetime, Message, even Xcode Simulator
+Everythings works Facetime, Message, even Xcode Simulator
 
 cs-active-config ➤ `03080000`
 
