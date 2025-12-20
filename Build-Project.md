@@ -1,6 +1,8 @@
 Welcome to the HP-Probook-EliteBook-Package-Creator-OC wiki!
-#### Prerequisite: `Xcode` installed
- Command Line Tools (CLT) for Xcode (from `xcode-select --install` or [Developer Apple Command Line Tools](https://developer.apple.com/download/all/)
+#### Prerequisite: `Xcode 26` installed 
+if you have a diferant Xcode version you have to convert as you need.
+
+Command Line Tools (CLT) for Xcode (from `xcode-select --install` or [Developer Apple Command Line Tools](https://developer.apple.com/download/all/)
 
 ### Build project from command in macOS
 ```
